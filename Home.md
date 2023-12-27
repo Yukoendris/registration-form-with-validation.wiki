@@ -1,6 +1,6 @@
 # Registration page dengan validasi menggunakan JavaScript
 Berikut ini adalah bagian dari proses saya belajar coding, dan saat ini saya mencoba membuat registration page disertai dengan validasi menggunakan javascript.
-## Step 1
+## Fitur 1
 Saya menggunakan referensi dari youtube untuk sedikit fitur yang saya gunakan pada registration page ini.
 ![Screenshot (7)](https://github.com/Yukoendris/registration-form-with-validation/assets/108189365/7702993e-18b0-4724-8564-2f2f50082890)
 <br>
@@ -20,4 +20,34 @@ Saya menggunakan referensi dari youtube untuk sedikit fitur yang saya gunakan pa
       ![Screenshot (8)](https://github.com/Yukoendris/registration-form-with-validation/assets/108189365/9e82e2c3-bf0d-46c8-8102-ed07020d66b4)
 
     <br>
-  Fitur ini hanya menggunakan css psuedo class :focus
+    Fitur ini hanya menggunakan css psuedo class :focus pada label dari inputbox <br>
+`.inputbox input:focus~label,
+.inputbox input:not(:placeholder-shown)~label{
+    color: rgb(34,193,195);
+    transform: translateX(10px) translateY(-9px) ;
+    padding: 0 9px ;
+    font-size: 0.90em ;
+    background: #fff;
+}`
+<br>
+    Dan pada tag input diberikan syntax `.inputbox input:not(:placeholder-shown)~label ` supaya pada saat kolom input diberi nilai, label pada input tetap berada diatas.
+<br>
+<br>
+![Screenshot (9)](https://github.com/Yukoendris/registration-form-with-validation/assets/108189365/e6c0c2ce-7435-4753-8f0d-52e75206e671)
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+## Fitur 2
+
+
+
+
+
+
+
+
+

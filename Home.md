@@ -42,6 +42,8 @@ Saya menggunakan referensi dari youtube untuk sedikit fitur yang saya gunakan pa
 <br>
 <br>
 ## Fitur 2
+Selanjutnya adalah membuat validasi menggunakan JavaScript.<br>
+
 
 
 

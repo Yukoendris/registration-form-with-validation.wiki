@@ -43,13 +43,24 @@ Saya menggunakan referensi dari youtube untuk sedikit fitur yang saya gunakan pa
 <br>
 ## Fitur 2
 Selanjutnya adalah membuat validasi menggunakan JavaScript.<br>
+seperti biasa membuat variable terlebih dahulu <br>
+lalu membuat tombol submit tidak mengirimkan pesan apapun dengan `preventDefault()`<br>
+
+
+![Capture](https://github.com/Yukoendris/registration-form-with-validation/assets/108189365/1c9c8bb5-c1c6-4a09-8c0f-ed20638d286e)
 
 
 
+<br>
+<br>
+membuat variable setError dengan parameter element dan message dan didalamnya membuat variable yg mengambil class .error
 
 
 
+![3](https://github.com/Yukoendris/registration-form-with-validation/assets/108189365/82e467ab-5076-42dd-b9ab-2efd81bed2bd)
+<br>
+selanjutnya membuat pengkondisian `validateInput()` seperti gambar dibawah ini
 
-
-
-
+![2](https://github.com/Yukoendris/registration-form-with-validation/assets/108189365/3eb6937d-497f-47bd-a591-9c165650671e)
+<br>
+Selesai.
